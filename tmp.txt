@@ -999,3 +999,6 @@
 [997][2025-11-13 09:35:10.570366] This video really made me burst out laughing.
 [998][2025-11-13 09:35:10.629601] This video really made me burst out laughing.
 Completed: 1000/1000
+Time span: 2025-11-13T09:34:10.930526+00:00 -> 2025-11-13T09:35:10.690695+00:00 (0:00:59.760169)
+Average interval: 0.059820 s
+Minimum interval: 0.002812 s
